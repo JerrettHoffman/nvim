@@ -16,6 +16,18 @@ return { {
               -- Create a keymap for vim.lsp.buf.implementation ...
             end
 
+            --vim.keymap.set('n', 'K', vim.lsp.buf.hover, { buffer = args.buf })
+            vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { buffer = args.buf })
+            vim.keymap.set('n', '<Leader>gt', vim.lsp.buf.type_definition, { buffer = args.buf })
+            vim.keymap.set('n', '<Leader>gi', vim.lsp.buf.implementation, { buffer = args.buf })
+            --vim.keymap.set('n', '<Leader>go', vim.lsp.buf.outgoing_calls, { buffer = args.buf })
+            vim.keymap.set('n', '<Leader>gr', vim.lsp.buf.references, { buffer = args.buf })
+            --vim.keymap.set('n', '<Leader>g~', vim.lsp.buf.rename, { buffer = args.buf })
+            vim.keymap.set('n', '<Leader>ca', vim.lsp.buf.code_action, { buffer = args.buf })
+            --vim.keymap.set('n', '<Leader>n', vim.diagnostic.goto_next, { buffer = args.buf })
+            --vim.keymap.set('n', '<Leader>N', vim.diagnostic.goto_prev, { buffer = args.buf })
+            --vim.keymap.set('n', '<Leader>E', function() switch_source_header(0) end, { buffer = args.buf })
+
             -- Enable auto-completion. Note: Use CTRL-Y to select an item. |complete_CTRL-Y|
             --if client:supports_method('textDocument/completion') then
             -- Optional: trigger autocompletion on EVERY keypress. May be slow!
