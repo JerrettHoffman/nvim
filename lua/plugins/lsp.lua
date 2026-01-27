@@ -23,7 +23,7 @@ return { {
             --vim.keymap.set('n', '<Leader>go', vim.lsp.buf.outgoing_calls, { buffer = args.buf })
             vim.keymap.set('n', '<Leader>gr', vim.lsp.buf.references, { buffer = args.buf })
             --vim.keymap.set('n', '<Leader>g~', vim.lsp.buf.rename, { buffer = args.buf })
-            vim.keymap.set('n', '<Leader>ca', vim.lsp.buf.code_action, { buffer = args.buf })
+            --vim.keymap.set('n', '<Leader>ca', vim.lsp.buf.code_action, { buffer = args.buf })
             --vim.keymap.set('n', '<Leader>n', vim.diagnostic.goto_next, { buffer = args.buf })
             --vim.keymap.set('n', '<Leader>N', vim.diagnostic.goto_prev, { buffer = args.buf })
             --vim.keymap.set('n', '<Leader>E', function() switch_source_header(0) end, { buffer = args.buf })
