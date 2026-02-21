@@ -18,6 +18,7 @@ return { {
       "json",
       "markdown",
       "go",
+      "sql",
     },
     auto_install = true,
   },
